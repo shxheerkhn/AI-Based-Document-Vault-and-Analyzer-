@@ -1,0 +1,4 @@
+project_id = "ai-document-vault"
+
+[functions.validate-file]
+verify_jwt = false

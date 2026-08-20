@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document Vault</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="letterhead">
+      <div class="letterhead-mark">
+        <span class="seal" aria-hidden="true">DV</span>
+        <div class="letterhead-text">
+          <h1>Document Vault</h1>
+          <p class="subtitle">Ledger &amp; Analysis</p>
+        </div>
+      </div>
+
+      <div class="connection">
+        <label for="api-base">Vault address</label>
+        <div class="connection-field">
+          <span id="status-dot" class="status-dot" data-state="unknown"></span>
+          <input id="api-base" type="text" spellcheck="false" autocomplete="off" />
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="ledger-panel" aria-label="Document ledger">
+        <div class="ledger-header">
+          <div>
+            <h2 class="panel-heading">Ledger</h2>
+            <p class="panel-subtext"><span id="entry-count">0</span> entries on record</p>
+          </div>
+          <div class="ledger-header-actions">
+            <button id="refresh-btn" type="button" class="btn btn-ghost">Refresh</button>
+            <button id="new-entry-btn" type="button" class="btn btn-primary">New entry</button>
+          </div>
+        </div>
+        <ul id="ledger-list" class="ledger-list"></ul>
+      </section>
+
+      <section class="detail-panel" id="detail-panel" aria-label="Entry detail"></section>
+    </main>
+
+    <div id="toast" class="toast" role="status" hidden></div>
+  </div>
+
+  <script type="module" src="dist/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart
+supabase
+python-dotenv
+groq
+pypdf
+requests
