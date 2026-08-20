@@ -1,7 +1,8 @@
-const STORAGE_KEY = "vault.apiBase";
-const DEFAULT_BASE = window.location.port === "8000"
-    ? window.location.origin
-    : "http://127.0.0.1:8000";
+const DEFAULT_BASE =
+    window.location.hostname === "127.0.0.1" ||
+    window.location.hostname === "localhost"
+        ? "http://127.0.0.1:8000"
+        : window.location.origin;
 export class ApiError extends Error {
     constructor(message, status) {
         super(message);
